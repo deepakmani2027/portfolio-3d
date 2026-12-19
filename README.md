@@ -29,7 +29,10 @@ npx serve .
 
 ## Deploy
 
-Deployed on Vercel. `vercel --prod` from this directory, or import the repo in the dashboard.
+Served from GitHub Pages, main branch, repository root:
+<https://deepakmani2027.github.io/portfolio-3d/>
+
+Any push to `main` rebuilds the site within a minute or so.
 
 ## Content
 
