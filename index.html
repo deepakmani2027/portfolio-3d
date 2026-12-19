@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Deepak Mani — Developer</title>
+<meta name="description" content="Deepak Mani — full-stack developer from Kolkata. TypeScript, Python and shipped web apps. Portfolio built in 3D.">
+<meta name="theme-color" content="#07050e">
+<meta property="og:title" content="Deepak Mani — Developer">
+<meta property="og:description" content="Full-stack developer from Kolkata. TypeScript, Python, and things that actually ship.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23e01b24'/%3E%3Cg stroke='%230b0710' stroke-width='5' fill='none'%3E%3Cpath d='M50 2v96M2 50h96M14 14l72 72M86 14L14 86'/%3E%3Ccircle cx='50' cy='50' r='20'/%3E%3C/g%3E%3C/svg%3E">
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}
+</script>
+</head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+
+<div class="loader" id="loader"><div class="loader-mark">THWIP</div></div>
+
+<canvas id="scene" aria-hidden="true"></canvas>
+<div class="vignette" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="scrim" id="scrim" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="brand" href="#hero" aria-label="Deepak Mani, home">
+    <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true">
+      <g stroke="currentColor" stroke-width="7" fill="none">
+        <path d="M50 6v88M6 50h88M20 20l60 60M80 20L20 80"/>
+      </g>
+      <circle cx="50" cy="50" r="17" fill="currentColor"/>
+    </svg>
+    <span>Deepak<span class="brand-dot">.</span></span>
+  </a>
+
+  <nav class="nav" id="nav">
+    <a href="#about"><em>01</em>Origin</a>
+    <a href="#work"><em>02</em>Work</a>
+    <a href="#skills"><em>03</em>Gear</a>
+    <a href="#contact"><em>04</em>Signal</a>
+  </nav>
+
+  <div class="topbar-right">
+    <button class="thwip" id="thwip" type="button">THWIP</button>
+    <button class="menu" id="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="hero">
+    <div class="hero-inner">
+      <p class="kicker"><span class="pulse" aria-hidden="true"></span> Kolkata, India · full-stack developer</p>
+      <h1 class="hero-title">
+        <span class="line" data-text="DEEPAK">DEEPAK</span>
+        <span class="line alt" data-text="MANI">MANI</span>
+      </h1>
+      <p class="hero-sub">I build web apps, ship them to production, and have fun doing it. TypeScript mostly, Python when the backend needs muscle.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#work">See the work <span aria-hidden="true">↓</span></a>
+        <a class="btn ghost" href="https://github.com/deepakmani2027" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+      <ul class="hero-meta">
+        <li><b>24</b><span>public repos</span></li>
+        <li><b>10</b><span>live deploys</span></li>
+        <li><b>2024</b><span>shipping since</span></li>
+      </ul>
+    </div>
+    <div class="scroll-hint" aria-hidden="true"><span></span>scroll</div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>THWIP</span><i>◆</i><span>TYPESCRIPT</span><i>◆</i><span>PYTHON</span><i>◆</i><span>C++</span><i>◆</i><span>ALWAYS SHIPPING</span><i>◆</i><span>REACT</span><i>◆</i><span>KOLKATA</span><i>◆</i>
+      <span>THWIP</span><i>◆</i><span>TYPESCRIPT</span><i>◆</i><span>PYTHON</span><i>◆</i><span>C++</span><i>◆</i><span>ALWAYS SHIPPING</span><i>◆</i><span>REACT</span><i>◆</i><span>KOLKATA</span><i>◆</i>
+    </div>
+  </div>
+
+  <section class="section" id="about">
+    <header class="sec-head">
+      <span class="sec-num">01</span>
+      <h2>Origin story</h2>
+    </header>
+    <div class="about-grid">
+      <div class="panel">
+        <p class="lede">"Having fun with coding" is what my GitHub bio says, and it is the honest version.</p>
+        <p>I'm a developer studying at Heritage Institute of Technology in Kolkata. Since 2024 I've been building things end to end: interfaces in TypeScript and React, backends in Python, and a habit of putting every finished project on the internet the same day instead of leaving it on my laptop.</p>
+        <p>Most of my repos have a live URL in the description. That is deliberate. A project that isn't deployed is a project nobody can judge.</p>
+      </div>
+      <aside class="stat-panel">
+        <div class="stat"><b>24</b><span>public repositories</span></div>
+        <div class="stat"><b>10</b><span>apps live on Vercel</span></div>
+        <div class="stat"><b>6</b><span>languages in use</span></div>
+        <div class="stat"><b>HITK</b><span>Heritage Institute of Technology</span></div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="work">
+    <header class="sec-head">
+      <span class="sec-num">02</span>
+      <h2>The work</h2>
+      <a class="sec-link" href="https://github.com/deepakmani2027?tab=repositories" target="_blank" rel="noopener">all repos ↗</a>
+    </header>
+
+    <div class="cards" id="cards">
+
+      <article class="card">
+        <div class="card-top"><span class="card-tag">TypeScript</span><span class="card-year">2026</span></div>
+        <h3>DharmaTech</h3>
+        <p>Connecting Sikkim to the world: a site for the state's monasteries with virtual tours, cultural notes and a research archive.</p>
+        <div class="card-links">
+          <a href="https://dharma-tech-three.vercel.app" target="_blank" rel="noopener">Live <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/deepakmani2027/sikkim-monastery" target="_blank" rel="noopener">Code</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="card-tag">TypeScript</span><span class="card-year">2026</span></div>
+        <h3>Cloud Study Hub</h3>
+        <p>A question bank for cloud computing: four modules, 200+ questions covering AWS, cloud services and security.</p>
+        <div class="card-links">
+          <a href="https://cloud-one-rho.vercel.app" target="_blank" rel="noopener">Live <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/deepakmani2027/cloud" target="_blank" rel="noopener">Code</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="card-tag">TypeScript</span><span class="card-year">2026</span></div>
+        <h3>InventoryPro</h3>
+        <p>An inventory, sales and operations platform for retail teams: stock in, stock out, and the numbers in between.</p>
+        <div class="card-links">
+          <a href="https://inventory-system-hitk.vercel.app" target="_blank" rel="noopener">Live <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/deepakmani2027/Inventory-system" target="_blank" rel="noopener">Code</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="card-tag">TypeScript</span><span class="card-year">2026</span></div>
+        <h3>Wall Calendar</h3>
+        <p>A calendar built as a wall planner, with a second take that hangs the month on a printed wall sheet.</p>
+        <div class="card-links">
+          <a href="https://calender-livid-seven.vercel.app/" target="_blank" rel="noopener">Live <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/deepakmani2027/calender" target="_blank" rel="noopener">Code</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="card-tag">JavaScript</span><span class="card-year">2025</span></div>
+        <h3>Swiggy Clone</h3>
+        <p>A front-end rebuild of the food delivery app: menu browsing and cart flow, in plain JavaScript.</p>
+        <div class="card-links">
+          <a href="https://github.com/deepakmani2027/swiggy" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="card-tag">CSS · JS</span><span class="card-year">2025</span></div>
+        <h3>Tic Tac Toe</h3>
+        <p>A browser game with win detection, score keeping and a board that resets cleanly.</p>
+        <div class="card-links">
+          <a href="https://tic-toc-toe-hitk.vercel.app" target="_blank" rel="noopener">Live <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/deepakmani2027/Tic-Toc-Toe" target="_blank" rel="noopener">Code</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="card-tag">CSS · JS</span><span class="card-year">2025</span></div>
+        <h3>To-do List</h3>
+        <p>The small app every developer writes once: add, complete, delete, and keep the list on reload.</p>
+        <div class="card-links">
+          <a href="https://to-do-list-hitk.vercel.app" target="_blank" rel="noopener">Live <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/deepakmani2027/to-do-list" target="_blank" rel="noopener">Code</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="card-tag">Python</span><span class="card-year">2026</span></div>
+        <h3>Backend Sikkim</h3>
+        <p>The server side of DharmaTech: the API that feeds the monastery site its tours and archive.</p>
+        <div class="card-links">
+          <a href="https://github.com/deepakmani2027/backend-sikkim" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="section" id="skills">
+    <header class="sec-head">
+      <span class="sec-num">03</span>
+      <h2>Web-slinging gear</h2>
+    </header>
+    <div class="gear-grid">
+      <div class="gear-bars">
+        <div class="bar"><span>TypeScript</span><div class="track"><i style="--w:88%"></i></div><em>8 repos</em></div>
+        <div class="bar"><span>CSS</span><div class="track"><i style="--w:62%"></i></div><em>5 repos</em></div>
+        <div class="bar"><span>JavaScript</span><div class="track"><i style="--w:54%"></i></div><em>4 repos</em></div>
+        <div class="bar"><span>C++</span><div class="track"><i style="--w:34%"></i></div><em>2 repos</em></div>
+        <div class="bar"><span>Python</span><div class="track"><i style="--w:34%"></i></div><em>2 repos</em></div>
+        <div class="bar"><span>HTML</span><div class="track"><i style="--w:22%"></i></div><em>1 repo</em></div>
+      </div>
+      <div class="gear-tags">
+        <h3>Also in the utility belt</h3>
+        <ul>
+          <li>React</li><li>Next.js</li><li>Vercel</li><li>Git &amp; GitHub</li>
+          <li>REST APIs</li><li>Python backends</li><li>Data structures</li><li>UI motion</li>
+        </ul>
+        <p class="gear-note">Pulled from what the repos actually use, not a wish list.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <header class="sec-head">
+      <span class="sec-num">04</span>
+      <h2>Send a signal</h2>
+    </header>
+    <div class="contact-panel">
+      <h3>Got something worth building?</h3>
+      <p>I'm reachable on GitHub. Open an issue, a discussion, or just say hello.</p>
+      <div class="contact-links">
+        <a class="btn light" href="https://github.com/deepakmani2027" target="_blank" rel="noopener">github.com/deepakmani2027 <span aria-hidden="true">↗</span></a>
+        <button class="btn dark" id="thwip2" type="button">Fire a web <span aria-hidden="true">✳</span></button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <span>© <span id="year">2026</span> Deepak Mani</span>
+  <span>Built with Three.js · hand-coded in Kolkata</span>
+</footer>
+
+<script src="app.js" defer></script>
+<script type="module" src="hero-scene.js"></script>
+</body>
+</html>
